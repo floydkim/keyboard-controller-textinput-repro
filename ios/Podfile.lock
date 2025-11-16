@@ -1748,7 +1748,7 @@ PODS:
     - React-RCTFBReactNativeSpec
     - ReactCommon/turbomodule/core
     - SocketRocket
-  - react-native-keyboard-controller (1.17.5):
+  - react-native-keyboard-controller (1.18.0):
     - boost
     - DoubleConversion
     - fast_float
@@ -2709,7 +2709,7 @@ SPEC CHECKSUMS:
   React-logger: 8bcfaf06f8c536fb9e9760526cf3d17ccd53e4ce
   React-Mapbuffer: b586f547cd5631696243760d9591b975596a5990
   React-microtasksnativemodule: 55f4c45b6319f7af1955a5dc7621eaf31bd114ce
-  react-native-keyboard-controller: 89d0c9350fbd76620cfff443dc4376e0ac99c289
+  react-native-keyboard-controller: df0af9c1b1bfb8635c042d533d5563f0b3860bdd
   react-native-safe-area-context: e48706fb09fde89f82e12bfb49b140cfdcb761f7
   React-NativeModulesApple: 5497ff3f4ab94454a3aee13e94f3f5f07cc5f70a
   React-oscompat: eb0626e8ba1a2c61673c991bf9dc21834898475d
